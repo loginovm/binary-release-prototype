@@ -38,7 +38,7 @@ func greetCMD() cmdtool.Command {
 		Short: "Print a greeting and the build-time rootcmd variables",
 		Action: cmdtool.SimpleRun(func(ctx context.Context, _ []string) error {
 			_, err := fmt.Fprintf(cmdtool.Output(ctx),
-				"Hello from %s %s!\nDownloadURL: %s\nStorageType: %s\n",
+				"Hello from %s %s!!\nDownloadURL: %s\nStorageType: %s\n",
 				rootcmd.AppName, rootcmd.Version, rootcmd.DownloadURL, rootcmd.StorageType)
 
 			return err
